@@ -39,9 +39,10 @@ understanding of how the underlying mechanisms work.
   *why*, a bounded scope and a "done when".
 - **Plan one sprint ahead, not more.** Only the next sprint is worked out in detail; everything further out stays a
   short direction.
-- **No deadlines.** Progress over pressure.
-- **Changes go through pull requests.** Issue drafts are markdown files in `sprints/`; once a pull request is
-  merged, a GitHub Action creates or updates the matching issues in the code repositories.
+- **No deadlines.** Focus Track is a side project next to my job as a developer, built mostly on weekends.
+  Progress over pressure.
+- **Issues come from approved plans.** Issue drafts are markdown files in `sprints/`; a GitHub Action creates or
+  updates the matching issues in the code repositories.
 
 ## Structure
 
@@ -56,5 +57,30 @@ decisions/           short records of important decisions and why they were made
 
 ## The issue template
 
-Every issue planned here follows the same shape: **TL;DR → Why → Workflow → Scope (in/out) → Tasks → Done when →
-Learning topics & sources**. See [`templates/issue.md`](templates/issue.md).
+Every issue planned here follows the same shape:
+
+```
+## TL;DR
+One or two lines on what this issue delivers, so it's clear at a glance.
+
+## Why
+The problem it solves for the user (or for the project) and why it matters now.
+
+## Workflow
+The steps a user goes through that this issue makes possible, e.g.
+"open planning → pick a step → schedule it → see it in my day".
+
+## Scope
+In:  what this issue covers.
+Out: what it deliberately leaves for later or for another issue.
+
+## Tasks
+- [ ] The concrete pieces of work, small enough to tick off one by one.
+
+## Done when
+- [ ] Observable results that prove it works, including tests and docs.
+
+## Learning topics & sources
+- Topics worth understanding while working on this, with links to docs,
+  guides or articles to read up on (now or later).
+```
