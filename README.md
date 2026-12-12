@@ -29,7 +29,7 @@ understanding of how the underlying mechanisms work.
 
 - Planning and design decisions are kept in the open.
 - The code repositories stay focused on the product and its history.
-- Issues in the code repos are generated from the approved plans in this repo.
+- All issues and milestones live here; pull requests in the code repositories link back to them.
 
 ## How planning works
 
@@ -41,23 +41,22 @@ understanding of how the underlying mechanisms work.
   short direction.
 - **No deadlines.** Focus Track is a side project next to my job as a developer, built mostly on weekends.
   Progress over pressure.
-- **Issues come from approved plans.** Issue drafts are markdown files in `sprints/`; a GitHub Action creates or
-  updates the matching issues in the code repositories.
+- **Issues are approved before they're created.** Each issue is linked to the pull requests that implement it, in
+  either code repository.
 
 ## Structure
 
 ```
 README.md            this file
 ROADMAP.md           current and next outcome, plus longer-term directions
-templates/           issue template used for the code repos
-sprints/             one file per sprint with the outcome and the drafted issues
+.github/             issue template used when creating new issues
 design/              mockups and usability notes
 decisions/           short records of important decisions and why they were made
 ```
 
 ## The issue template
 
-Every issue planned here follows the same shape:
+Every issue planned here follows the same shape. GitHub prefills it when you open a new issue:
 
 ```
 ## TL;DR
@@ -83,4 +82,8 @@ Out: what it deliberately leaves for later or for another issue.
 ## Learning topics & sources
 - Topics worth understanding while working on this, with links to docs,
   guides or articles to read up on (now or later).
+
+## Pull requests
+- Links to the pull requests in focus-track-api and focus-track-ui that
+  implement this issue.
 ```
